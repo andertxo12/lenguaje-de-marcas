@@ -1,0 +1,136 @@
+/* ===== Estilos generales ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #222222;
+    background-color: #f2efe9;
+}
+
+a {
+    color: #1a5e8a;
+}
+
+a:hover {
+    color: #c0392b;
+}
+
+/* ===== Cabecera ===== */
+.cabecera {
+    background-color: #1f2a38;
+    color: #ffffff;
+    text-align: center;
+    padding: 24px 16px;
+}
+
+.cabecera h1 {
+    margin: 0;
+    font-size: 2.4em;
+}
+
+.lema {
+    margin: 4px 0 12px;
+    font-style: italic;
+    color: #d6dde6;
+}
+
+.cabecera a {
+    color: #ffd166;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.9em;
+}
+
+/* ===== Contenedor flexible ===== */
+.contenedor {
+    width: 90%;          /* ancho flexible: se adapta a la ventana */
+    max-width: 800px;    /* como máximo 800px */
+    margin: 0 auto;      /* 0 arriba y abajo, automático a los lados: centrado */
+    padding: 32px 0;
+}
+
+.contenedor h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    border-bottom: 3px solid #1f2a38;
+    padding-bottom: 6px;
+    margin-bottom: 8px;
+}
+
+.aviso {
+    font-size: 0.85em;
+    color: #666666;
+    margin-top: 0;
+}
+
+/* ===== Noticias ===== */
+.noticia {
+    background-color: #ffffff;
+    padding: 24px;
+    margin-bottom: 32px;
+    border-left: 6px solid #1a5e8a;
+    border-radius: 4px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    overflow-wrap: break-word;
+}
+
+.categoria {
+    display: inline-block;
+    margin: 0;
+    padding: 2px 10px;
+    background-color: #1a5e8a;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.75em;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 3px;
+}
+
+.noticia h3 {
+    margin: 12px 0 4px;
+    font-size: 1.5em;
+    line-height: 1.25;
+}
+
+.datos {
+    margin-top: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.85em;
+    color: #666666;
+}
+
+.autor {
+    font-weight: bold;
+}
+
+/* ===== Imagen ===== */
+figure {
+    margin: 16px 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+figcaption {
+    font-size: 0.8em;
+    color: #666666;
+    font-style: italic;
+    margin-top: 6px;
+}
+
+/* ===== Pie ===== */
+.pie {
+    text-align: center;
+    padding: 16px;
+    background-color: #1f2a38;
+    color: #d6dde6;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.8em;
+}
